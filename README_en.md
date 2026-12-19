@@ -7,8 +7,8 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Language](https://img.shields.io/badge/Language-Japanese%20%7C%20English-blue)](docs/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24243319.svg)](https://doi.org/10.5281/zenodo.24243319)
-[![Rows](https://img.shields.io/badge/Rows-1618-informational)](data/registry.csv)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--11-brightgreen)](https://github.com/Leading-AI-IO/the-japan-breach-registry-2026)
+[![Rows](https://img.shields.io/badge/Rows-1815-informational)](data/registry.csv)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--19-brightgreen)](https://github.com/Leading-AI-IO/the-japan-breach-registry-2026)
 
 <p align="left">
   <img src="./assets/ogp_design.png" width="80%">
@@ -107,6 +107,9 @@ The 389 new rows break down as 260 disclosed 14–20 November, 128 from earlier 
 (Added 11 December 2026)
 110 cases disclosed 4–10 December and 37 cases from earlier notices and from pending were admitted. The ledger has 1,618 rows and 124 cases are pending. The largest new rows: Pal Group Holdings approx. 9.6 million records (PAL CLOSET member information; number of accounts), mont-bell approx. 4.39 million records in total, Seibu Holdings / Seibu Prince Hotels Worldwide approx. 2.86 million people, Gakken Holdings up to 2,625,279 records, the Japan Football Association approx. 2.5 million records ("JFA Passport") and Ringbell approx. 1.77 million people (non-member data). **1,379 rows state the vector and 239 do not; 91 of the 147 new rows (62%) came through a contractor.** New chain origins: Activalues "talkappi" (19 rows of hotels and other clients that disclosed), Scala Communications "i-entry", manaable (13 rows of nursing associations and prefectures), Bears, ODK Solutions "KIZUNA-X", PARCO Digital Marketing "PICTONA", oRo "applog" and Value HR. Among follow-ups, Arara finalised the exfiltrated email addresses at 82,035,384 and stated that the attacks "originated in an SQL injection attack"; ZOZO (the KARTE case) gave approx. 15.24 million people, Nikkei 1,975,174 records and Hankoya.com up to approx. 2.91 million records, while Yamada Denki (renovation management system) narrowed the possible exfiltration to up to 999,557 records. Of the 147 rows, 19 were found by cross-checking the aggregator after the search was finished and then checked against their primary notices, and 14 were checked by opening, in the author's browser (Claude in Chrome), notices WebFetch could not read. Notices whose leaked items are only member IDs or internal management numbers (the KARTE cases of Mitsukoshi Isetan, Rakuten Securities, Mazda and others) were kept pending.
 
+(Added 19 December 2026)
+167 cases disclosed 10–18 December and 30 cases from earlier notices were admitted. The ledger has 1,815 rows and 124 cases are pending. The largest new rows: Yodobashi Camera 10,432,119 records, Goldwin up to 7,443,198 records, Pizza Hut Japan 4,074,382 records, Meitetsu Kanko Service up to approx. 4 million records, Tohan approx. 3 million people and Konami Digital Entertainment up to approx. 2.24 million records, possibly (11 rows of one million or more; one of ten million or more, Yodobashi Camera). **1,522 rows state the vector and 293 do not; 102 of the 197 new rows (52%) came through a contractor.** New rows came through chains such as manaable, eventos (bravesoft), talkappi, NTT West's certificate issuance service (universities), KARTE and Yotpo. Follow-ups were added to 67 existing rows (44 additions, 23 corrections). Of the pending cases, 6 moved into the ledger, 3 were removed and 9 were added (124 in all). 30 of rows 1619–1815 were re-checked against primary notices by another AI agent (one value corrected). None of the 197 new notices mentions attacker-side AI.
+
 (Corrected 3 November 2026)  
 **Chapter 1's "not the count, but the size" is corrected for October.** Trend Micro's own article of 16 October (primary) counts 52 incidents in 1–9 October alone (about 5.8 a day, 2.6 times the January–September average). But 170 of the ledger's 268 October rows are contractor rows: much of the rise is organisations disclosing one intrusion, not the number of intrusions. Collapsing contractor chains, the 300 rows correspond to roughly 144 independent intrusions, about a third with a disclosed vector. Tokyo Shoko Research counted eight 10-million-plus breaches at listed companies by 23 October (three as of 5 October). **H7's "leaning refuted for large rows" is withdrawn**: skyticket, Prestige International and Yumirlink describe abused credentials, though taken during the intrusion, not bought on a market.
 
@@ -147,6 +150,9 @@ None of the 156 notices added on 5 December does either; no mention stands at 1,
 (Added 11 December 2026)
 **Two victim-side notices now mention attacker-side AI.** Among the 147 rows added on 11 December, 1587 Japan Society for Occupational Health (contractor Atlas, "Confit"; 7 December) wrote that "it is believed that a third party from overseas exploited this flaw by a method of broadly searching for vulnerabilities using AI or similar". Like 079 it is an inference with no supporting trace stated, so the book places it in Tier 3 (possibility). No mention stands at 1,616 of 1,618 rows.
 
+(Added 19 December 2026)
+None of the 197 notices added on 19 December mentions attacker-side AI either; no mention stands at 1,813 of 1,815 rows.
+
 ### Eight explanations
 
 Attacker-side AI, disclosure rules, Japan-specific weaknesses, a single actor, tool diffusion, defender-side AI disclosing vulnerabilities, credential markets, chance. Tested on identical criteria, **none is supported for Japan.** The book writes "undetermined" and leaves it there.
@@ -161,10 +167,10 @@ The defender's (Project Glasswing: announced 7 April → initial update 22 May, 
 
 | File | Role | Contents |
 | --- | --- | --- |
-| [registry.json](./data/registry.json) | **Canonical** | Admission criteria, column definitions and rules at the top; 31 rows plus 16 pending cases (36 rows and 11 pending as of 2026-10-16; 71 rows and 25 pending as of 2026-10-26; 300 rows and 67 pending as of 2026-11-03; 507 rows and 91 pending as of 2026-11-08; 584 rows and 110 pending as of 2026-11-10; 844 rows and 120 pending as of 2026-11-14; 1,233 rows and 126 pending as of 2026-11-21; 1,315 rows and 129 pending as of 2026-11-26; 1,471 rows and 114 pending as of 2026-12-05; (Added 11 December 2026) 1,618 rows and 124 pending as of 2026-12-11) |
+| [registry.json](./data/registry.json) | **Canonical** | Admission criteria, column definitions and rules at the top; 31 rows plus 16 pending cases (36 rows and 11 pending as of 2026-10-16; 71 rows and 25 pending as of 2026-10-26; 300 rows and 67 pending as of 2026-11-03; 507 rows and 91 pending as of 2026-11-08; 584 rows and 110 pending as of 2026-11-10; 844 rows and 120 pending as of 2026-11-14; 1,233 rows and 126 pending as of 2026-11-21; 1,315 rows and 129 pending as of 2026-11-26; 1,471 rows and 114 pending as of 2026-12-05; (Added 11 December 2026) 1,618 rows and 124 pending as of 2026-12-11; (Added 19 December 2026) 1,815 rows and 124 pending as of 2026-12-19) |
 | [registry.csv](./data/registry.csv) | Derived | Spreadsheet-friendly (UTF-8 with BOM, 14 columns)<br>(Corrected 15 November 2026)<br>From v6.1, Japanese only, 12 columns (UTF-8 with BOM). The verbatim wording of the notices is in this file |
 | [registry_en.csv](./data/registry_en.csv) | Derived | (Added 15 November 2026)<br>English only, 12 columns (UTF-8 with BOM). Quotations are translated from the Japanese notices; the verbatim wording is in registry.csv |
-| [registry_en.json](./data/registry_en.json) | Derived | (Added 15 November 2026)<br>English-only JSON (844 rows and 120 pending cases) with English key names; pending cases are translated too. The canonical file is registry.json; this one is for reading<br>(Added 24 November 2026)<br>1,233 rows and 126 pending cases as of 2026-11-21<br>(Added 26 November 2026)<br>1,315 rows and 129 pending cases as of 2026-11-26<br>(Added 5 December 2026)<br>1,471 rows and 114 pending cases as of 2026-12-05<br>(Added 11 December 2026)<br>1,618 rows and 124 pending cases as of 2026-12-11 |
+| [registry_en.json](./data/registry_en.json) | Derived | (Added 15 November 2026)<br>English-only JSON (844 rows and 120 pending cases) with English key names; pending cases are translated too. The canonical file is registry.json; this one is for reading<br>(Added 24 November 2026)<br>1,233 rows and 126 pending cases as of 2026-11-21<br>(Added 26 November 2026)<br>1,315 rows and 129 pending cases as of 2026-11-26<br>(Added 5 December 2026)<br>1,471 rows and 114 pending cases as of 2026-12-05<br>(Added 11 December 2026)<br>1,618 rows and 124 pending cases as of 2026-12-11<br>(Added 19 December 2026)<br>1,815 rows and 124 pending cases as of 2026-12-19 |
 | [build_registry.py](./scripts/build_registry.py) | Generator | Builds the CSV files, the English-only JSON and the Chapter 4 table from the canonical file |
 
 The table in the text and the two data files are updated in the same commit.
@@ -204,6 +210,7 @@ From v6.1 there are two CSV files, the Japanese `registry.csv` and the English `
 | 2026-12-05 | v9.0 | Ninth edition. 1,471 rows, 114 pending. The 1,315 eighth-edition rows are unchanged; 1316–1471 added (85 disclosed 26 November–3 December; 71 disclosed on or before 25 November, of which 35 from pending and 36 missed through the eighth edition; rows 1394–1433 were found by cross-checking the aggregator after the search, and rows 1434–1471 by reopening pending cases in the author's browser, Claude in Chrome). Follow-ups added to 35 rows (289, 589, 976, 1159, 1231 and 1308 are corrections). The 129 pending cases were retried: 42 removed, 27 added. Thirty of rows 1316–1393 were re-checked against the primary notices by AI agents that had not seen the drafts (one value changed). Additions to the Prologue (Japanese edition) and Chapters 1–4. Chapters 5 onward were not reviewed |
 
 | 2026-12-11 | v10.0 | Tenth edition. 1,618 rows, 124 pending. The 1,471 ninth-edition rows are unchanged; 1472–1618 added (110 disclosed 4–10 December; 37 disclosed on or before 3 December [14 from pending, 23 missed through v9.0]; rows 1563–1604 (42) were found by checking leads and by cross-checking the aggregator after the search, and rows 1605–1618 (14) by opening notices WebFetch could not read in the author's browser [Claude in Chrome]). Dated follow-ups in the notes of 36 rows (26 corrections). The 114 pending cases were retried: 15 moved into the ledger, 5 removed, 30 added. 30 of rows 1472–1562 were re-checked against primary notices by AI agents that had not seen the drafts (no value corrected). A second notice mentioning attacker-side AI (1587 Japan Society for Occupational Health; Tier 3). Dated additions to the prologue, chapters 1–4, H1 of chapter 5 and chapter 7 |
+| 2026-12-19 | v11.0 | Eleventh edition. 1,815 rows, 124 pending. The 1,618 tenth-edition rows are unchanged; 1619–1815 added (167 disclosed 10–18 December; 30 disclosed on or before 9 December; rows 1619–1700 [82] from the primary-route search, rows 1701–1781 [81] from checking leads and cross-checking the aggregator, rows 1782–1815 [34] checked by opening, in the author's browser [Claude in Chrome], notices WebFetch could not read). Follow-ups reflected in 67 rows (44 additions, 23 corrections). Pending: 6 moved into the ledger, 3 removed, 9 added. 30 of rows 1619–1815 were re-checked by another AI agent (1 value corrected). Still two notices mentioning attacker-side AI. Dated additions to the prologue, chapters 1–4, H1 of chapter 5 and chapter 7 |
 
 ---
 
@@ -241,6 +248,9 @@ The pending cases number 114 as of the ninth edition (5 December 2026).
 
 (Added 11 December 2026)
 The pending cases number 124 as of the tenth edition (11 December 2026).
+
+(Added 19 December 2026)
+The pending cases number 124 as of the eleventh edition (19 December 2026).
 
 Issues that include a verdict — "AI caused this," "AI had nothing to do with it" — are accepted minus the verdict. The book records only what primary sources say.
 
